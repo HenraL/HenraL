@@ -6,15 +6,19 @@
 
 ## Langages
   * C (the Epitech style)
+  * C++ (Object Oriented as well as libraries for embedded systems, a.k.a IOT)
   * Python
   * Html/Css/JavaScript
   * Node.js
   * Docker
   * Docker-compose
+  * Kubernetes (beginner level)
   * Bash
   * Batch
   * MariaDB/MySQL
-  * Github Action
+  * MSSQL (Microsoft SQL)
+  * Github Actions
+  * Power Automate
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HenraL&theme=blue-green&layout=compact)
 
